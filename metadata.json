@@ -1,0 +1,5 @@
+{
+  "name": "SonicAnalyze - AI Mixing Assistant",
+  "description": "Upload audio tracks to instantly detect BPM, Key, Genre, and receive professional mixing advice using Gemini AI.",
+  "requestFramePermissions": []
+}
